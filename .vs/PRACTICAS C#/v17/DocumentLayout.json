@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|c:\\users\\ramos\\onedrive\\escritorio\\practicas antony\\practicas c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|c:\\users\\ramos\\onedrive\\escritorio\\practicas antony\\practicas c#\\division.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|solutionrelative:division.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|c:\\users\\ramos\\onedrive\\escritorio\\practicas antony\\practicas c#\\multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|solutionrelative:multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|c:\\users\\ramos\\onedrive\\escritorio\\practicas antony\\practicas c#\\resta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|solutionrelative:resta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|c:\\users\\ramos\\onedrive\\escritorio\\practicas antony\\practicas c#\\suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DC0F088-7ABC-4576-AD44-BCF95D59EC66}|PRACTICAS C#.csproj|solutionrelative:suma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DIVISION.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\DIVISION.cs",
+              "RelativeDocumentMoniker": "DIVISION.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\DIVISION.cs",
+              "RelativeToolTip": "DIVISION.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T00:10:21.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MULTIPLICACION.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\MULTIPLICACION.cs",
+              "RelativeDocumentMoniker": "MULTIPLICACION.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\MULTIPLICACION.cs",
+              "RelativeToolTip": "MULTIPLICACION.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T00:09:47.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RESTA.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\RESTA.cs",
+              "RelativeDocumentMoniker": "RESTA.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\RESTA.cs",
+              "RelativeToolTip": "RESTA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T00:09:13.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SUMA.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\SUMA.cs",
+              "RelativeDocumentMoniker": "SUMA.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\SUMA.cs",
+              "RelativeToolTip": "SUMA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T00:08:33.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ramos\\OneDrive\\Escritorio\\PRACTICAS ANTONY\\PRACTICAS C#\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T00:06:54.505Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
